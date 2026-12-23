@@ -1,1 +1,1 @@
-{"run":"50581514023","url":"","port":"","health":"","restarts":0,"up":21004,"ts":1797762331,"status":"stopped","err":"Traceback (most recent call last):","next":"lorddigitalpay-arch/assets-aa60625a","next_ts":1797762036}
+{"run":"51341020330","url":"","port":"","health":"","restarts":0,"up":83,"ts":1798031717,"status":"running","err":"Traceback (most recent call last):","next":"","next_ts":0}
